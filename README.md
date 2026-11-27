@@ -22,6 +22,7 @@
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-plain.svg" width = "40px"/>
   <!-- <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original-wordmark.svg" width = "40px"/> -->
   <!-- <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/claude/claude-original.svg" width = "40px"/> -->
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" />
 </div>
 <hr>
 
@@ -39,6 +40,7 @@
 
 
 
+<br>
 <h3>Copyright</h3>
 <p>Consulted with OpenAI’s ChatGPT to assist with coding solutions, UI ideas, and content refinement.</p>
 <p>All rights reserved.</p>
