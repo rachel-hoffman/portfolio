@@ -3,10 +3,10 @@
 ## Technologies
 <ul>
     <li>HTML</li>
-    CSS
-    JavaScript
-    GitHub Pages
-    Google Analytics
+    <li>CSS</li>
+    <li>JavaScript</li>
+    <li>GitHub Pages</li>
+    <li>Google Analytics</li>
 </ul>
 
 ## Purpose
