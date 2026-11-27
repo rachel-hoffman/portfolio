@@ -1,8 +1,16 @@
-# portfolio
-## developed by Rachel Hoffman
+# Personal Portfolio Website
 
+## Technologies
+HTML
+CSS
+JavaScript
+GitHub Pages
+Google Analytics
 
-consulted with OpenAI’s ChatGPT to assist with coding solutions, UI ideas, and content refinement
+## Purpose
+...
 
-all rights reserved
+## Copyright
+consulted with OpenAI’s ChatGPT to assist with coding solutions, UI ideas, and content refinement.
+all rights reserved.
 
