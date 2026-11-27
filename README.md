@@ -9,9 +9,8 @@
     <li>Google Analytics</li>
 </ul>
 <br> -->
-
+<h3>Technologies Used</h3>
 <div align = "center"/>
-  <h3>Technologies Used</h3> <br>
   <!--Logos are from devicon.com-->
   <!-- <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/figma/figma-original.svg" width = "40px"/> -->
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/canva/canva-original.svg" width = "40px"/>
@@ -32,10 +31,13 @@
 
 <h3>Resume</h3>  
   <!--IMG from svgrepo.com-->	
+
+  
 | | |
 |:---|:---|
 | <img src="images/profile.png" width="40"> | **<a href="https://rachelhoff.com" target="_blank">rachelhoff.com</a>** |
-<br>
+
+
 
 <h3>Copyright</h3>
 <p>Consulted with OpenAI’s ChatGPT to assist with coding solutions, UI ideas, and content refinement.</p>
