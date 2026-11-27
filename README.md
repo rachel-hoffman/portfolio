@@ -30,13 +30,12 @@
 <p>This website brought together my foundations in both front-end development and UX design. I planned, designed, coded, and managaged the process of every part of this project. I used HTML, CSS, and JavaScript to create the final product, and I handled all the hosting, file management, and updates through GitHub. I even created all the pixel art myself. Altogether, this allowed me to create something something that feels uniquely mine.</p>
 <br>
 
-<h3>Resume</h3>  
-  <!--IMG from svgrepo.com-->	
+<h3>View the live site</h3>	
 
   
 | | |
 |:---|:---|
-| <img src="images/profile.png" width="40"> | **<a href="https://rachelhoff.com" target="_blank">rachelhoff.com</a>** |
+| <img src="images/desktop.png" width="40"> | **<a href="https://rachelhoff.com" target="_blank">rachelhoff.com</a>** |
 
 
 
