@@ -35,7 +35,7 @@
   
 | | |
 |:---|:---|
-| <img src="images/desktop.png" width="40"> | **<a href="https://rachelhoff.com" target="_blank">rachelhoff.com</a>** |
+| <img src="images/portfolio.png" width="40"> | **<a href="https://rachelhoff.com" target="_blank">rachelhoff.com</a>** |
 
 
 
