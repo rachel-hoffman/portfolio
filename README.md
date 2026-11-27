@@ -41,7 +41,7 @@
 
 <br>
 <h3>Copyright</h3>
-<p>Consulted with OpenAI’s ChatGPT to assist with coding solutions, UI ideas, and content refinement.</p>
+<p>Consulted with OpenAI’s ChatGPT to assist with some coding solutions, UI ideas, and content refinement.</p>
 <p>All rights reserved.</p>
 
 
