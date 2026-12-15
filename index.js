@@ -128,13 +128,13 @@ document.addEventListener("scroll", () => {
 // ===== Content Protection Script (Enhanced Image Protection) =====
 
 // // Disable right-click globally, except for allowed elements
-// document.addEventListener("contextmenu", function (event) {
-//   const tag = event.target.tagName.toLowerCase();
-//   const allowedTags = ["input", "textarea", "a", "video"];
-//   if (!allowedTags.includes(tag)) {
-//     event.preventDefault();
-//   }
-// });
+document.addEventListener("contextmenu", function (event) {
+  const tag = event.target.tagName.toLowerCase();
+  const allowedTags = ["input", "textarea", "a", "video"];
+  if (!allowedTags.includes(tag)) {
+    event.preventDefault();
+  }
+});
 
 // Disable text selection (optional)
 document.addEventListener("selectstart", e => e.preventDefault());
