@@ -26,11 +26,9 @@
     <div id="header-container"></div>
     <script src="index.js"></script>
 
- 
 
-    <main role="main" id="main-content">
+    <main role="main" class="indexMain">
 
-      
       <div class="windowOptions">
         <a href="index.html"><svg class="svg" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
           <path d="M18 18L12 12M12 12L6 6M12 12L18 6M12 12L6 18"/>
@@ -38,33 +36,56 @@
       </div>
 
 
-      <div class="topLeft2">
-      <!--<img class="imgPlaceholder" id="resume" src="images/Resume.png">-->
-        <h2 id="resumeTitle">Contact Me</h2><br>
-        <h4 class="para">Let’s chat!</h4>
-        <h4 class="para">I’m currently looking to gain further professional experience in the fields of User Experience and Computer Science. Whether you have a project, an opportunity, or just want to say hi, I’d love to hear from you. Feel free to connect with me on LinkedIn as well!</h4>
-        <br><br>
+        <h2 id="resumeTitle" style="padding-left: 50px;">Contact Me</h2><br>
+          <!-- <h4 class="para">Let’s chat!</h4> -->
+
+      <div class="indexMainGrid"> <!--Grid style for the topLeft/bottomRight divs-->
+        <div class="topLeft">
+        <!--<img class="imgPlaceholder" id="resume" src="images/Resume.png">-->
+
+        <!--Links to contact methods-->
+        <!--Github-->
+        <a href="https://www.github.com/rachel-hoffman/" target="_blank">
+            <div class="videoLink" id="resumeLink">
+              <!-- <img src="images/github.png" id="contactIcon"> -->
+              <!--GitHub SVG from https://devicon.dev/-->
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" id = "contactIcon"/>
+              <p>View my GitHub</p>
+              <svg class="svgLink" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor">
+                <path d="M200,64V168a8,8,0,0,1-16,0V83.314L69.65674,197.65723a8.00018,8.00018,0,0,1-11.31348-11.31446L172.686,72H88a8,8,0,0,1,0-16H192A8.00039,8.00039,0,0,1,200,64Z"/>
+              </svg>
+            </div>
+          </a>
+        <!--LinkedIn-->
         <a href="https://www.linkedin.com/in/rachoffman/" target="_blank">
-          <div class="videoLink" id="resumeLink">
-            <img src="images/in.png" id="contactIcon">
-            <p>Connect on LinkedIn</p>
-            <svg class="svgLink" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor">
-              <path d="M200,64V168a8,8,0,0,1-16,0V83.314L69.65674,197.65723a8.00018,8.00018,0,0,1-11.31348-11.31446L172.686,72H88a8,8,0,0,1,0-16H192A8.00039,8.00039,0,0,1,200,64Z"/>
-            </svg>
-          </div>
-        </a>
-        <a href="mailto:rachel331h@gmail.com" target="_blank">
-          <div class="videoLink" id="resumeLink">
-            <img src="images/email.png" id="contactIcon">
-            <p>Send an email</p>
-            <svg class="svgLink" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor">
-              <path d="M200,64V168a8,8,0,0,1-16,0V83.314L69.65674,197.65723a8.00018,8.00018,0,0,1-11.31348-11.31446L172.686,72H88a8,8,0,0,1,0-16H192A8.00039,8.00039,0,0,1,200,64Z"/>
-            </svg>
-          </div>
-        </a>
-    
+            <div class="videoLink" id="resumeLink">
+              <!-- <img src="images/in.png" id="contactIcon"> -->
+              <!--LinkedIn SVG from https://devicon.dev/-->
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linkedin/linkedin-original.svg" id = "contactIcon"/>
+              <p>Connect on LinkedIn</p>
+              <svg class="svgLink" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor">
+                <path d="M200,64V168a8,8,0,0,1-16,0V83.314L69.65674,197.65723a8.00018,8.00018,0,0,1-11.31348-11.31446L172.686,72H88a8,8,0,0,1,0-16H192A8.00039,8.00039,0,0,1,200,64Z"/>
+              </svg>
+            </div>
+          </a>
+          <!--Email-->
+          <a href="mailto:rachel331h@gmail.com" target="_blank">
+            <div class="videoLink" id="resumeLink">
+              <img src="images/email.png" id="contactIcon">
+              <p>Send an email</p>
+              <svg class="svgLink" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor">
+                <path d="M200,64V168a8,8,0,0,1-16,0V83.314L69.65674,197.65723a8.00018,8.00018,0,0,1-11.31348-11.31446L172.686,72H88a8,8,0,0,1,0-16H192A8.00039,8.00039,0,0,1,200,64Z"/>
+              </svg>
+            </div>
+          </a>
+      </div>
+
+        <div class = "bottomRight" style="display: inline;">
+          <h4 class="para">I’m currently looking to gain further professional experience in the fields of User Experience and Computer Science. Whether you have a project, an opportunity, or just want to say hi, I’d love to hear from you!</h4>
+          <br><br>    
         </div>
 
+      </div>
     </main>
 
 

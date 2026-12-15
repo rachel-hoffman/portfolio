@@ -1238,7 +1238,7 @@ fill:#ffffff;stroke:transparent;
   gap: .5rem;
   grid-template-columns: 1fr 1fr;
   padding: 1rem;
-  padding-bottom: 50px;
+  padding-bottom: 0px;
 }
 
 /*add resizing for mobile*/

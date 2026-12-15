@@ -10,7 +10,7 @@
     padding-bottom: 50px;
   }
  .indexMainGrid{
-  padding-bottom: 50px;
+  padding-bottom: 50px; /*Hoping this update fixes the taskbar not hitting the bottom of the "desktop." Was 50px.*/
  }
   h2{
     font-size:4rem;
@@ -19,9 +19,17 @@
   height: 100px;
 }
 
+.bottomRight{
+  gap:0px;
+  }
+.topLeft{
+  gap:0px;
+  padding-top:0px;
+}
+
 .icon{
-  height:120px;
-  width:120px;
+  height:100px;
+  width:100px;
 }
 .personalDiv {
     flex: 1 1 100%;  /* stack vertically */
@@ -83,8 +91,8 @@
 }
 
 .icon{
-  height:100px;
-  width:100px;
+  height:80px;
+  width:80px;
 }
     .subheading{
     font-size: 1.5rem;
@@ -252,8 +260,8 @@
 }
 
 .icon{
-  height:100px;
-  width:100px;
+  height:60px;
+  width:60px;
 }
 .halloweenImg {
   width:100px;
@@ -408,8 +416,8 @@ h2{
 }
 
 .icon{
-  height:100px;
-  width:100px;
+  height:80px;
+  width:80px;
 }
 .healthBar{
   display: flex;

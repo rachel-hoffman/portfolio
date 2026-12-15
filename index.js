@@ -12,9 +12,7 @@ fetch('header.html')
   .catch(err => console.error('Header failed to load:', err));
 
 
-// =====================
 // THEME TOGGLE
-// =====================
 function setupThemeToggle() {
   const toggleNight = document.querySelector(".toggleNight");
   const toggleDay = document.querySelector(".toggleDay");
@@ -37,9 +35,9 @@ function setupThemeToggle() {
 }
 
 
-// =====================
 // HEARTS + BOMB
-// =====================
+// Removing these features for now; they are distracting and out-of-place for the core experience of the personal portfolio website.
+/* 
 function setupHeartsAndBomb() {
   let lives = parseInt(localStorage.getItem('lives')) || 3;
 
@@ -112,11 +110,10 @@ function setupHeartsAndBomb() {
     });
   }
 }
+  */
 
 
-// =====================
-// HALLOWEEN FADE (works independently)
-// =====================
+// FADE FOR SPECIAL HOVER ITEMS ON INDEX.HTML
 document.addEventListener("scroll", () => {
   const hat = document.getElementById("halloween");
   if (!hat) return; // avoid errors on pages without the element
@@ -130,14 +127,14 @@ document.addEventListener("scroll", () => {
 
 // ===== Content Protection Script (Enhanced Image Protection) =====
 
-// Disable right-click globally, except for allowed elements
-document.addEventListener("contextmenu", function (event) {
-  const tag = event.target.tagName.toLowerCase();
-  const allowedTags = ["input", "textarea", "a", "video"];
-  if (!allowedTags.includes(tag)) {
-    event.preventDefault();
-  }
-});
+// // Disable right-click globally, except for allowed elements
+// document.addEventListener("contextmenu", function (event) {
+//   const tag = event.target.tagName.toLowerCase();
+//   const allowedTags = ["input", "textarea", "a", "video"];
+//   if (!allowedTags.includes(tag)) {
+//     event.preventDefault();
+//   }
+// });
 
 // Disable text selection (optional)
 document.addEventListener("selectstart", e => e.preventDefault());
@@ -170,10 +167,7 @@ document.addEventListener("auxclick", function (e) {
 console.log("Content protected © Rachel Hoffman");
 
 
-// =====================
-// Clock Function
-// =====================
-
+// Clock Function for bottom desktop bar
 function updateClock(){
   const clock = document.getElementById("clock");
 
