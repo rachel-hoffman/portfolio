@@ -192,8 +192,8 @@ a {
   }
 
 .icon{
-  height:150px;
-  width:150px;
+  height:100px;
+  width:100px;
   image-rendering: pixelated;
 }
 .arrowIcon{
@@ -1238,7 +1238,7 @@ fill:#ffffff;stroke:transparent;
   gap: .5rem;
   grid-template-columns: 1fr 1fr;
   padding: 1rem;
-  padding-bottom: 0px;
+  padding-bottom: 100px;
 }
 
 /*add resizing for mobile*/
