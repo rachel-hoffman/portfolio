@@ -148,7 +148,8 @@ a {
   display:flex;
   align-items: center;
   justify-content: center;
-  height: 150px;
+  height: 130px;
+  width: 130px;
   position: relative; /* so tooltip positions relative to this box */
   display: inline-flex;
   transition: transform 0.2s ease;
@@ -192,8 +193,8 @@ a {
   }
 
 .icon{
-  height:100px;
-  width:100px;
+  height:130px;
+  width:130px;
   image-rendering: pixelated;
 }
 .arrowIcon{
