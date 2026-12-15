@@ -49,17 +49,17 @@
         <p class="subheading">SQL Server |  DB Architecture</p>
 
         <p class="para">
-          ...
+           This project was a personal endeavor to build a cloud-based relational database for a commercial business. I designed a database in SQL Server for a fictional hat store, Hats R Us, that stores product, customer, and order information. The database tracks inventory levels and sales data through relationships between the tables, and check constraints enforce data integrity at the database level.
         </p>
 
       <p class="para">
-        ...
+         This project allowed me to practice designing database schema that fit business needs and gain experience in SQL Server Management Studio. I had previously build a very simple, non-relational database using MySQL in a Linux terminal, and had queried an existing database in PostgreSQL; however, I had not yet designed a relational database myself, which is what I set out to accomplish here.
       </p>
         
       </div>
 
        <div class="imageTitle">
-            <img class="portfolioImg" id="galleryImg" src="images/Doula/doulaCover.png">
+            <img class="portfolioImg" id="galleryImg" src="images/hats_r_us/db_cover.png" alt="Hats R Us Database">
       </div>
     </div>
 
@@ -101,12 +101,12 @@
               </g></g></g>
             </svg>
           <h4 class="processTitle">Deliver</h4>
-          <p class="processPara">Creating the database in SQL Server Mana.</p>
+          <p class="processPara">Creating the database in SQL Server Management Studio.</p>
       </div>
 
     </main>
 
-    <!--<main class="content">
+    <main class="content">
 
       <div class="title-h3">
         <h3>My Work</h3>
@@ -114,32 +114,57 @@
 
       <div class="myWorkContainer">
 
-      <div class="myWorkSection">
-        <div class="myWorkTextContainer">
-          <h4 class="bold">Planning the Design</h4>
-          <p>I laid the ground work with a color palette and some initial design references to spark inspiration. Playing with color combinations and font choices is an early part of my design process and lays the ground work for an accessible product.</p>
+        <div class="myWorkSection">
+          <div class="myWorkTextContainer">
+            <h4 class="bold">Considering business needs</h4>
+            <p>I started by identifying the information that Hats R Us would need to store and manage. i considered the product, customer, and sales data they would want to view and/or have on record.</p>
+          </div>
+          <div class="myWorkImgContainer">
+            <img class="myWorkImg" src="images/hats_r_us/db_initial_notes.png" alt="Hats R Us notes">
+          </div>
         </div>
-        <div class="myWorkImgContainer">
-          <img class="myWorkImg" src="images/doula/doulaMobile.png">
+        
+        <div class="myWorkSection">
+          <div class="myWorkTextContainer">
+            <h4 class="bold">Planning DB Schema</h4>
+            <p>I sketched the tables Hats R Us would need to store this information. For each column, I considered the data type best fitting the data, any constraints I should impose, and the relationships between columns in other tables. I made sure to identify foreign keys and any other relationships I would need to establish when creating the database.</p>
+          </div>
+          <div class="myWorkImgContainer">
+            <img class="myWorkImg" src="images/hats_r_us/db_sketch_cropped.jpg" alt="Tables sketch">
+          </div>
         </div>
-      </div>
-  -->
 
+        <div class="myWorkSection">
+          <div class="myWorkTextContainer">
+            <h4 class="bold">Lookup Tables</h4>
+            <p>I also created some lookup tables to store static data like product categories and customer types. I also added a "States" table to lookup tax rates for each order. Shipping costs I kept as a flat rate for the purposes of this project.</p>
+          </div>
+          <div class="myWorkImgContainer">
+            <img class="myWorkImg" src="images/hats_r_us/db_lookup.jpg" alt="Lookup tables sketch">
+          </div>
+        </div>
+       
+        <div class="myWorkSection">
+          <div class="myWorkTextContainer">
+            <h4 class="bold">Building the Tables</h4>
+            <p>Once the schema was clearly defined, I created the tables using SQL Server Management Studio. I created the tables, indexes, and constraints laid out to ensure data integrity.</p>
+          </div>
+          <div class="myWorkImgContainer">
+            <img class="myWorkImg" src="images/hats_r_us/db_table.png" alt="Database table">
+          </div>
+        </div>
 
-      <!--<div class="myWorkSection">
-        <div class="myWorkTextContainer">
-          <h4>Final Design</h4>
-          <p>Lorem ipsum Lorem ipsum Lorem ipsum Lorem ipsum. Lorem ipsum Lorem ipsum Lorem ipsum Lorem ipsum. Lorem ipsum Lorem ipsum Lorem ipsum Lorem ipsum.</p>
-        <p>Lorem ipsum Lorem ipsum Lorem ipsum Lorem ipsum. Lorem ipsum Lorem ipsum Lorem ipsum Lorem ipsum. Lorem ipsum Lorem ipsum Lorem ipsum Lorem ipsum.</p>
-       <p>Lorem ipsum Lorem ipsum Lorem ipsum Lorem ipsum. Lorem ipsum Lorem ipsum Lorem ipsum Lorem ipsum. Lorem ipsum Lorem ipsum Lorem ipsum Lorem ipsum.</p>
-       <p>Lorem ipsum Lorem ipsum Lorem ipsum Lorem ipsum. Lorem ipsum Lorem ipsum Lorem ipsum Lorem ipsum. Lorem ipsum Lorem ipsum Lorem ipsum Lorem ipsum.</p>
+        <div class="myWorkSection">
+          <div class="myWorkTextContainer">
+            <h4 class="bold">Establishing Table Relationships</h4>
+            <p>For each foreign key defined in the schema sketches, I established the corresponding relationships in the database. These foreign key relationships connect the tables and ensure data consistency. And just like that, we have a relational database!</p>
+          </div>
+          <div class="myWorkImgContainer">
+            <img class="myWorkImg" src="images/hats_r_us/db_relationships.png" alt="Database relationships">
+          </div>
         </div>
-        <div class="myWorkImgContainer">
-          <img class="myWorkImg" src="images/calendarDsktp.png">
-        </div>
-      </div>
-    -->
-      </div>
+
+      </div> <!-- Close myWorkContainer -->
     </main>
  
 
@@ -148,7 +173,8 @@
         <h3>Final Design</h3>
       </div>
 
-      <div class="title-h3">
+      <!--Prototype Link (N/A here)-->
+      <!-- <div class="title-h3">
         <a class ="link" href="https://birth-and-beyond.framer.website/" target="blank">
             <div class="videoLink">
               <p>View the latest prototype</p>
@@ -157,25 +183,20 @@
               </svg>
             </div>
           </a>
-        </div>
+        </div> -->
       
-      <div class="title-h3">
+      <!-- 
+        COME BACK TO THIS TO ADD FINAL THOUGHTS
+        !!!!!!!!!
+        <div class="title-h3">
         <p class="para">
-          This project strengthened my skills in Figma, HTML, CSS, and front-end layout while giving me the opportunity to design a website tailored to a small service-based business. From early research and wireframing to visual design and development, I worked through each stage of the process to create a cohesive and thoughtful user experience.
-          <br><br>
-          The goal was to design a site that feels calm, supportive, and easy to navigate for families seeking doula services. I focused on clear information hierarchy, approachable visuals, and responsive design so the experience works smoothly across devices.
-          <br><br>
-          This project reflects my interest in building complete digital experiences from concept to implementation. It also helped me refine my approach to translating a brand’s values into a functional, welcoming online presence.
+          In conclusion...
         </p>
-      </div>
+      </div> -->
  
-      <div class="myWorkSection" style="padding:50px;align-items: flex-start;">
-        <div class="myWorkTextContainer">
-         <img src="images/Doula/doulaDesktop.png" id="img1" alt="final website screen">
-        </div>
-        <div class="myWorkImgContainer">
-           <img src="images/Doula/doulaMobile.png" id="img1" alt="final website screen">
-        </div>
+      <!--FINAL DESIGN PICS-->
+      <div class="center">
+       <img src="images/hats_r_us/db_diagram.png" id="img1" alt="final DB diagram">
       </div>
       
     </main>
