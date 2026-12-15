@@ -142,14 +142,61 @@ a {
 
 }
 
-
-
-.iconPlaceholder{
+/*ICON DESKTOP*/
+.iconDesktop{
   display:flex;
   align-items: center;
   justify-content: center;
   height: 130px;
   width: 130px;
+  position: relative; /* so tooltip positions relative to this box */
+  display: inline-flex;
+  transition: transform 0.2s ease;
+}
+  .iconDesktop .tooltip {
+  background-image:linear-gradient(to right, #612880, #39194fbd);
+  width:fit-content;
+  height:60px;
+  display:flex;
+  flex-direction:row;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  font-size:14px;
+  color:white;
+  padding: 10px;
+  border-radius:10px;
+  margin-top:12px;
+  font-size:1rem;
+
+  position: absolute;
+  bottom: -35px; /* below the image */
+  left: 50%;
+  transform: translateX(-50%);
+  white-space: nowrap;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.25s ease, bottom 0.25s ease;
+  z-index: 2;
+  }
+  .iconDesktop:hover .tooltip {
+    opacity: 1;
+    bottom: -80px; /* small rise effect */
+
+  }
+  /* Tilt + slight scale on hover (same as hat) */
+  .iconDesktop:hover img {
+    transform: rotate(-10deg) scale(1.05);
+    transition: transform 0.25s ease;
+  }
+
+
+/*ICON PLACEHOLDER*/
+.iconPlaceholder{
+  display:flex;
+  align-items: center;
+  justify-content: center;
+  height: 150px;
   position: relative; /* so tooltip positions relative to this box */
   display: inline-flex;
   transition: transform 0.2s ease;

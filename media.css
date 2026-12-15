@@ -18,6 +18,9 @@
   .iconPlaceholder{
   height: 100px;
 }
+  .iconDesktop{
+  height: 100px;
+}
 
 .bottomRight{
   gap:0px;
@@ -86,6 +89,9 @@
   }
 
 .iconPlaceholder{
+  height: 80px;
+}
+  .iconDesktop{
   height: 80px;
 }
 
@@ -256,6 +262,9 @@
   .iconPlaceholder{
   height: 60px;
 }
+  .iconDesktop{
+  height: 60px;
+}
 
 .icon{
   height:60px;
@@ -395,6 +404,10 @@
   .iconPlaceholder{
   height: 100px;
 }
+  .iconDesktop{
+  height: 100px;
+}
+
 .halloweenImg {
   width:80px;
 }
