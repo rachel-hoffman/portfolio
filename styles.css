@@ -250,8 +250,18 @@ a {
   image-rendering: pixelated;
 }
 
-
-
+/* Icon subtext */
+.iconText{
+  color: #9542c2;
+  /*#612880, #39194fbd*/
+  text-align: center;
+  font-size: 0.8rem;
+  padding:0;
+  margin:0;
+}
+.iconText.light-mode{
+  color:#612880;
+}
 
 
 
@@ -366,7 +376,7 @@ a {
       background: #1b1a24;
       border-top: 2px solid black;
       text-align: center;
-      font-size: 0.95rem;
+      font-size: 0.8rem;
       display:flex;
       flex-direction:row;
       align-items: center;
